@@ -1,0 +1,5 @@
+Tasks:
+1. Create a new branch in your GitHub repository
+2. Find one project and clone it
+3. Create a new file called homework.txt
+4. Push the content on your new branch
